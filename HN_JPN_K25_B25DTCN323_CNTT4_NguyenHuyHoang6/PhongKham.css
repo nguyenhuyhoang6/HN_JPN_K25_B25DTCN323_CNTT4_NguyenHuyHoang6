@@ -1,0 +1,45 @@
+.title_1{
+    background-color: #0EA5E9;
+    color:white;
+    text-align: center;
+    border-radius: 10px;
+     padding:15px;
+
+}
+.home_1{
+    text-align: center;
+    text-decoration: none;
+    background-color: #E0F2FE;
+    color:rgb(14, 14, 142);
+    border-radius: 10px;
+     padding:15px;
+}
+.introduce{
+    background-color: white;
+    border-radius: 10px;
+    padding:15px;
+
+}
+.bghome_1{
+    background-color: #F1F5F9;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    
+}
+.introduce_2{
+    background-color: #ECFEFF;
+    border-radius: 10px;
+    padding:15px;
+    border-left:10px solid rgb(1, 110, 120);
+}
+.hotline_1{
+    text-align: center;
+    background-color: black;
+    color:white;
+    border-radius: 10px;
+    padding:15px;
+}
+.home_2:hover{
+    background-color: #1172b3;
+    color:white;
+}
